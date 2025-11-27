@@ -1,0 +1,8 @@
+{
+  "name": "ReoSudoku",
+  "description": "A minimalist, stealthy Sudoku application with a hidden communication layer.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
